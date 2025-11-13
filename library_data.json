@@ -1,0 +1,11 @@
+{
+    "books": [
+        {
+            "id": "b101",
+            "title": "python basics",
+            "author": "alice",
+            "issued": false,
+            "issued_to": null
+        }
+    ]
+}
